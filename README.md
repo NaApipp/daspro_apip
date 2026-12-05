@@ -39,6 +39,11 @@ git checkout array
 git checkout struct_geometri
 ```
 
+- Ujian Tengah Semester Semester 1 Dasar Pemrograman
+```bash
+git checkout uts_daspro
+```
+
 
 
 ## Menampilkan Tugas
