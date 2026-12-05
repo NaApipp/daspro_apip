@@ -33,7 +33,6 @@ git checkout array
 
 
 
-
 ## Menampilkan Tugas
 
 Gunakan perintah berikut untuk melihat daftar branch yang tersedia:
@@ -46,4 +45,14 @@ Untuk berpindah ke branch tugas tertentu:
 
 ```bash
 git switch nama-branch
+```
+
+
+## Cara Running C++
+
+```bash
+g++ main.cpp -o main
+```
+```bash
+main.exe
 ```
