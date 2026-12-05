@@ -14,10 +14,15 @@ Repository ini digunakan untuk menyimpan dan mengelola seluruh tugas mata kuliah
 Setiap tugas dikelompokkan dalam branch Git yang terpisah agar proses pengembangan dan peninjauan dapat dilakukan secara teratur.
 
 ## Daftar Tugas / Daftar Branch
+- Tugas Pertemuan 7 = Diskon Belanja, biaya parkir, dan pembelian tiket bioskop
+```bash
+git checkout pertemuan_7
+```
 - Tugas Pertemuan 8 = Klasifikasi Bilangan & Sistem Penjualan Toko Baba Slamet
 ```bash
 git checkout pertemuan_8
 ```
+
 
 
 
