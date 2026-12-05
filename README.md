@@ -30,6 +30,14 @@ git checkout pertemuan_8
 ```bash
 git checkout array
 ```
+- ADT / Abstract Data Type = Menampilkan data transaksi penjualan obat Apotik Segar Waras
+```bash
+git checkout array
+```
+- Menghitung rumus = Struct Geometri
+```bash
+git checkout struct_geometri
+```
 
 
 
