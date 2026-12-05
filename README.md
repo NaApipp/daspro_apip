@@ -26,6 +26,10 @@ git checkout pertemuan_7
 ```bash
 git checkout pertemuan_8
 ```
+- Array = Array 2D and Array 3D
+```bash
+git checkout array
+```
 
 
 
