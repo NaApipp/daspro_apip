@@ -14,6 +14,10 @@ Repository ini digunakan untuk menyimpan dan mengelola seluruh tugas mata kuliah
 Setiap tugas dikelompokkan dalam branch Git yang terpisah agar proses pengembangan dan peninjauan dapat dilakukan secara teratur.
 
 ## Daftar Tugas / Daftar Branch
+- Tugas Pertemuan 6 = Operasi Aritmetika, Operator Assignment, Operator Increment dan Decrement, dan Ekstraksi Digit dan Pecahan
+```bash
+git checkout pertemuan_6
+```
 - Tugas Pertemuan 7 = Diskon Belanja, biaya parkir, dan pembelian tiket bioskop
 ```bash
 git checkout pertemuan_7
