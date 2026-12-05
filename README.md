@@ -5,6 +5,7 @@ Repository ini digunakan untuk menyimpan dan mengelola seluruh tugas mata kuliah
 ## Pemilik
 
 **Nama:** Nabil Arif
+
 **NIM:** A18.2026.00240
 
 
@@ -13,6 +14,11 @@ Repository ini digunakan untuk menyimpan dan mengelola seluruh tugas mata kuliah
 Setiap tugas dikelompokkan dalam branch Git yang terpisah agar proses pengembangan dan peninjauan dapat dilakukan secara teratur.
 
 ## Daftar Tugas / Daftar Branch
+- Tugas Pertemuan 8 = Klasifikasi Bilangan & Sistem Penjualan Toko Baba Slamet
+```bash
+git checkout pertemuan_8
+```
+
 
 
 ## Menampilkan Tugas
