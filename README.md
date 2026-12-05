@@ -30,7 +30,7 @@ git checkout pertemuan_8
 ```bash
 git checkout array
 ```
-- ADT / Abstract Data Type = Menampilkan data transaksi penjualan obat Apotik Segar Waras
+- ADT / Abstract Data Type = Menampilkan data transaksi penjualan obat Apotik Segar Waras dengan data hardcode
 ```bash
 git checkout array
 ```
