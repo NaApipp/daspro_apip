@@ -43,6 +43,10 @@ git checkout struct_geometri
 ```bash
 git checkout uts_daspro
 ```
+- Fungsi = Perhitungan gaji karyawan, Pengelolaan dan penghitungan nilai mahasiswa, dan Sistem penjualan barang sederhana.
+```bash
+git checkout program_fungsi
+```
 
 
 
