@@ -47,6 +47,10 @@ git checkout uts_daspro
 ```bash
 git checkout program_fungsi
 ```
+- Responsi ADT dan Fungsi = Struct/ADT, array, fungsi, pencarian linear, menu, dan analisis data 
+```bash
+git checkout responsi_adt_fungsi
+```
 
 
 
