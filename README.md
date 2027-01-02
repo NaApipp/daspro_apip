@@ -55,6 +55,10 @@ git checkout responsi_adt_fungsi
 ```bash
 git checkout pdp
 ```
+- KisI-Kisi Uas = plikasi konsol berbasis C++ untuk mengelola data inventaris barang di gudang menggunakan **Abstract Data Type (ADT)** `struct`, **array**, **prosedur**, dan **fungsi rekursif**.
+```bash
+git checkout  kisikisi_uas
+```
 
 
 
